@@ -1,0 +1,8 @@
+{
+  "name": "frontend-michivet",
+  "compatibility_date": "2026-12-06",
+  "assets": {
+    "directory": "./dist/vet-whatsapp-demo",
+    "not_found_handling": "single-page-application"
+  }
+}

@@ -130,6 +130,34 @@ En Vercel, usa Angular como framework y configura el output directory:
 dist/vet-whatsapp-demo
 ```
 
+Si se despliega como **Cloudflare Worker con assets**, no existe un campo
+`Output directory` en el panel. Wrangler utiliza `wrangler.jsonc`, donde se
+define:
+
+```json
+{
+  "assets": {
+    "directory": "./dist/vet-whatsapp-demo"
+  }
+}
+```
+
+En ese caso usa:
+
+```text
+Build command: npm run build
+Deploy command: npx wrangler deploy
+Preview command: npx wrangler dev
+```
+
+Para permitir que la demo se embeba únicamente desde el portafolio, el
+proyecto incluye `public/_headers` con una política `frame-ancestors` para:
+
+```text
+https://leovaldiviasuasnabar.dev
+https://www.leovaldiviasuasnabar.dev
+```
+
 ## Contacto y WhatsApp
 
 Las acciones de contacto abren primero un diálogo propio de Angular 22. El
