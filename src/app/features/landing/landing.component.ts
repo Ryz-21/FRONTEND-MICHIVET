@@ -1,13 +1,11 @@
 ﻿import { Component, computed, signal } from '@angular/core';
 import { COPY, LANGUAGES, type Language, type TranslationKey } from '../../i18n';
-import { AccordionModule } from 'primeng/accordion';
-import { DialogModule } from 'primeng/dialog';
 
 type CopyKey = TranslationKey;
 type Question = { label: string; answer: string };
 
 @Component({
-  imports: [AccordionModule, DialogModule],
+  imports: [],
   selector: 'app-landing',
   styleUrl: './landing.component.scss',
   templateUrl: './landing.component.html',
@@ -20,6 +18,7 @@ export class LandingComponent {
   protected readonly language = signal<Language>('es');
   protected readonly languageChanging = signal(false);
   protected isWhatsAppDialogOpen = false;
+  protected readonly openInfoPanel = signal<string | null>('assistant');
   protected readonly questions = computed<Question[]>(() => {
     const copy = COPY[this.language()];
     return [
@@ -63,6 +62,10 @@ export class LandingComponent {
   protected openWhatsApp(): void {
     window.open(this.contactUrl(), '_blank', 'noopener,noreferrer');
     this.isWhatsAppDialogOpen = false;
+  }
+
+  protected toggleInfoPanel(panel: string): void {
+    this.openInfoPanel.update((current) => current === panel ? null : panel);
   }
 
   protected closeDemo(): void {

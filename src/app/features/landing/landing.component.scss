@@ -757,6 +757,45 @@ h2 em {
     opacity: 0;
   }
 }
+.dialog-backdrop {
+  align-items: center;
+  background: rgba(23, 27, 24, 0.78);
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  padding: 1.25rem;
+  position: fixed;
+  z-index: 30;
+}
+.whatsapp-dialog {
+  background: var(--paper);
+  box-shadow: 10px 10px 0 var(--orange);
+  max-height: 90vh;
+  max-width: 560px;
+  overflow: auto;
+  padding: 2.5rem;
+  position: relative;
+  width: 100%;
+}
+.whatsapp-dialog h2 {
+  font-size: clamp(2.2rem, 6vw, 3.2rem);
+  margin: 0 0 1.25rem;
+}
+.dialog-close {
+  background: transparent;
+  border: 0;
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 2rem;
+  line-height: 1;
+  position: absolute;
+  right: 1rem;
+  top: .75rem;
+}
+.dialog-close:hover {
+  color: var(--orange-dark);
+  transform: rotate(8deg);
+}
 .whatsapp-dialog-content {
   color: var(--ink);
 }
@@ -765,8 +804,47 @@ h2 em {
   line-height: 1.6;
   margin: 0 0 1rem;
 }
-.whatsapp-dialog-content p-accordion {
-  display: block;
+.faq-intro {
+  color: var(--ink);
+  font-size: .75rem;
+  font-weight: 900;
+  letter-spacing: .04em;
+  margin: 1.25rem 0 .5rem;
+  text-transform: uppercase;
+}
+.info-accordion {
+  border-top: 1px solid var(--line);
+  margin-top: 1.25rem;
+}
+.info-item {
+  border-bottom: 1px solid var(--line);
+}
+.info-item button {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: var(--ink);
+  cursor: pointer;
+  display: flex;
+  font: inherit;
+  font-size: .72rem;
+  font-weight: 900;
+  justify-content: space-between;
+  letter-spacing: .04em;
+  padding: 1rem 0;
+  text-align: left;
+  text-transform: uppercase;
+  width: 100%;
+}
+.info-item button span {
+  color: var(--orange-dark);
+  font-size: 1.2rem;
+}
+.info-item p {
+  color: var(--muted);
+  font-size: .85rem;
+  line-height: 1.6;
+  margin: 0 0 1rem;
 }
 .dialog-actions {
   align-items: center;
@@ -788,6 +866,18 @@ h2 em {
 }
 .dialog-cancel:hover {
   color: var(--ink);
+}
+@media (max-width: 640px) {
+  .whatsapp-dialog {
+    padding: 2.25rem 1.25rem 1.25rem;
+  }
+  .dialog-actions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+  .dialog-actions .button {
+    justify-content: center;
+  }
 }
 
 .modal-backdrop {

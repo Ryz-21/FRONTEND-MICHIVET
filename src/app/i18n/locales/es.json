@@ -51,7 +51,9 @@
   "responses": "respuestas",
   "responds": "responde en segundos"
   ,"dialogTitle": "Abrir conversación en WhatsApp"
-  ,"dialogLead": "Serás redirigido a WhatsApp para conversar directamente con Leo."
+  ,"dialogLead": "Serás redirigido a WhatsApp para conversar directamente con Leo Suasnabar, desarrollador de esta app."
+  ,"faqIntro": "Algunas preguntas frecuentes son:"
+  ,"footerCredit": "Proyecto de automatización · desarrollado por Leo Suasnabar"
   ,"assistantAccordion": "El nombre del asistente cambia"
   ,"assistantAccordionText": "Puedes elegir el nombre y la personalidad del asistente. En esta demo se llama Mía."
   ,"businessAccordion": "Se adapta a tu negocio"
