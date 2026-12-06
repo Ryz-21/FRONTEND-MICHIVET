@@ -1,0 +1,204 @@
+<main class="site-shell" [class.language-changing]="languageChanging()">
+  <nav class="nav">
+    <a class="brand" href="#inicio" aria-label="MichiVet inicio">
+      <img class="brand-icon" src="michivet-icon.svg" alt="" aria-hidden="true" />
+      <span>MICHI<span class="brand-mark">VET</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#inicio">{{ t('home') }}</a>
+      <a href="#como-funciona">{{ t('how') }}</a>
+      <a href="#demo">{{ t('demo') }}</a>
+      <a class="nav-contact" href="#whatsapp-dialog" (click)="openWhatsAppDialog($event)">{{ t('contact') }}</a>
+      <button class="language-switcher" type="button" aria-label="Change language" i18n-aria-label="@@languageSelector"
+        [class.switching]="languageChanging()" (click)="cycleLanguage()">
+        {{ nextLanguage().toUpperCase() }}
+      </button>
+    </div>
+  </nav>
+
+  <section class="hero" id="inicio">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> {{ t('eyebrow') }}</p>
+      <h1>{{ t('heroTitle') }}<br /><em>{{ t('heroAccent') }}</em> {{ t('available') }}</h1>
+      <p class="hero-text">{{ t('heroText') }}</p>
+      <div class="hero-actions">
+        <button class="button button-dark" type="button" (click)="openDemo()">
+          {{ t('tryDemo') }} <span>↗</span>
+        </button>
+        <a class="text-link" href="#whatsapp-dialog" (click)="openWhatsAppDialog($event)">{{ t('learn') }} <span>→</span></a>
+      </div>
+      <div class="proof-row">
+        <span>{{ t('proof') }}</span>
+        <span class="proof-line"></span>
+        <span>{{ t('publicDemo') }}</span>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-label="Vista previa del asistente de WhatsApp" role="img">
+      <div class="sun-shape"></div>
+      <div class="cat-card">
+        <div class="cat-ear left"></div>
+        <div class="cat-ear right"></div>
+        <div class="cat-face">
+          <span class="cat-eye left-eye"></span><span class="cat-eye right-eye"></span>
+          <span class="cat-nose"></span>
+          <span class="cat-mouth"></span>
+          <span class="cat-patch"></span>
+        </div>
+        <span class="cat-whisker w-left-one"></span><span class="cat-whisker w-left-two"></span>
+        <span class="cat-whisker w-right-one"></span><span class="cat-whisker w-right-two"></span>
+      </div>
+      <div class="floating-note note-top">{{ t('responses') }}<br /><strong>24/7</strong></div>
+      <div class="floating-note note-bottom"><span>●</span> {{ t('responds') }}</div>
+      <div class="phone-preview">
+        <div class="phone-top"><span>9:41</span><span>● ● ▰</span></div>
+        <div class="chat-header"><span class="mini-avatar">🐾</span>
+          <div><strong>Mía · MichiVet</strong><small>{{ t('online') }}</small></div><b>⋮</b>
+        </div>
+        <div class="chat-body">
+          <div class="chat-date">{{ t('today') }}</div>
+          <div class="bubble incoming">{{ t('greeting') }}<br />{{ t('greetingQuestion') }}</div>
+          <div class="bubble outgoing">{{ t('phoneQuestion') }}</div>
+          <div class="bubble incoming">{{ t('phoneAnswer') }}</div>
+          <div class="bubble incoming tiny">✓ ✓</div>
+        </div>
+        <div class="chat-input">{{ t('input') }} <span>➤</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="marquee" aria-label="Características">
+    <span>{{ t('fast') }}</span><b>✳</b><span>{{ t('human') }}</span><b>✳</b><span>{{ t('less')
+      }}</span><b>✳</b><span>{{ t('cared') }}</span>
+  </section>
+
+  <section class="how-section" id="como-funciona">
+    <div class="section-heading">
+      <p class="eyebrow">{{ t('sectionEyebrow') }}</p>
+      <h2>{{ t('sectionTitle') }}<br /><em>{{ t('sectionAccent') }}</em></h2>
+    </div>
+    <div class="steps">
+      <article><span class="step-number">01</span>
+        <h3>{{ t('step1') }}</h3>
+        <p>{{ t('step1Text') }}</p>
+      </article>
+      <article><span class="step-number">02</span>
+        <h3>{{ t('step2') }}</h3>
+        <p>{{ t('step2Text') }}</p>
+      </article>
+      <article><span class="step-number">03</span>
+        <h3>{{ t('step3') }}</h3>
+        <p>{{ t('step3Text') }}</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="demo-section" id="demo">
+    <div>
+      <p class="eyebrow">{{ t('publicEyebrow') }}</p>
+      <h2>{{ t('demoTitle') }}<br /><em>{{ t('demoAccent') }}</em></h2>
+      <p>{{ t('demoText') }}</p>
+    </div>
+    <button class="button button-orange" type="button" (click)="openDemo()">{{ t('openDemo') }} <span>↗</span></button>
+  </section>
+
+  <footer class="footer">
+    <span>MICHI<span class="brand-mark">VET</span> © 2026</span>
+    <span>Proyecto de automatización · por Leo Valdivia</span>
+    <a href="#whatsapp-dialog" (click)="openWhatsAppDialog($event)">{{ t('real') }}</a>
+  </footer>
+
+  <a
+    class="whatsapp-float"
+    href="#whatsapp-dialog"
+    (click)="openWhatsAppDialog($event)"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactarme por WhatsApp"
+    i18n-aria-label="@@whatsappContact"
+    [title]="t('contact')"
+  >
+    <span class="whatsapp-float-label">{{ t('contact') }}</span>
+    <span class="whatsapp-glyph" aria-hidden="true">
+      <svg viewBox="0 0 24 24" role="img">
+        <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .4 5.2.4 11.7c0 2.1.6 4.1 1.6 5.8L.3 23.8l6.5-1.7a11.7 11.7 0 0 0 5.3 1.3h.1c6.5 0 11.7-5.3 11.7-11.7 0-3.1-1.2-6-3.4-8.2ZM12.2 21.3h-.1c-1.7 0-3.4-.5-4.9-1.3l-.3-.2-3.8 1 1-3.7-.2-.3a9.5 9.5 0 0 1-1.5-5.1c0-5.3 4.3-9.6 9.7-9.6 2.6 0 5 1 6.8 2.8a9.5 9.5 0 0 1 2.8 6.8c0 5.3-4.3 9.6-9.5 9.6Zm5.3-7.2c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.7-.8-2.8-1.4-3.9-3.2-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5 0-.1-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.1 4.6 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/>
+      </svg>
+    </span>
+  </a>
+</main>
+
+<p-dialog
+  [(visible)]="isWhatsAppDialogOpen"
+  [modal]="true"
+  [draggable]="false"
+  [resizable]="false"
+  [dismissableMask]="true"
+  [style]="{ width: 'min(92vw, 560px)' }"
+  [header]="t('dialogTitle')"
+  i18n-header="@@whatsappDialogTitle"
+>
+  <div class="whatsapp-dialog-content">
+    <p class="dialog-lead">{{ t('dialogLead') }}</p>
+    <p-accordion value="0">
+      <p-accordion-panel value="0">
+        <p-accordion-header>{{ t('assistantAccordion') }}</p-accordion-header>
+        <p-accordion-content>
+          <p>{{ t('assistantAccordionText') }}</p>
+        </p-accordion-content>
+      </p-accordion-panel>
+      <p-accordion-panel value="1">
+        <p-accordion-header>{{ t('businessAccordion') }}</p-accordion-header>
+        <p-accordion-content>
+          <p>{{ t('businessAccordionText') }}</p>
+        </p-accordion-content>
+      </p-accordion-panel>
+      <p-accordion-panel value="2">
+        <p-accordion-header>{{ t('privacyAccordion') }}</p-accordion-header>
+        <p-accordion-content>
+          <p>{{ t('privacyAccordionText') }}</p>
+        </p-accordion-content>
+      </p-accordion-panel>
+    </p-accordion>
+    <div class="dialog-actions">
+      <button class="dialog-cancel" type="button" (click)="isWhatsAppDialogOpen = false">{{ t('cancelWhatsApp') }}</button>
+      <button class="button button-dark" type="button" (click)="openWhatsApp()">{{ t('openWhatsApp') }}</button>
+    </div>
+  </div>
+</p-dialog>
+
+@if (isDemoOpen()) {
+<div class="modal-backdrop" role="presentation" (click)="closeDemo()">
+  <section class="demo-modal" role="dialog" aria-modal="true" aria-labelledby="demo-title"
+    (click)="$event.stopPropagation()">
+    <button class="close-button" type="button" [attr.aria-label]="t('close')" (click)="closeDemo()">×</button>
+    <div class="modal-kicker"><span class="online-dot"></span> {{ t('interactive') }}</div>
+    <h2 id="demo-title">Mía <em>{{ t('greetingQuestion') }}</em></h2>
+    <p class="modal-intro">{{ t('modalIntro') }}</p>
+    <div class="demo-phone">
+      <div class="demo-phone-notch"></div>
+      <div class="demo-phone-status"><span>9:41</span><span>● ● ▰</span></div>
+      <div class="demo-phone-header"><span class="mini-avatar">🐾</span>
+          <div><strong>Mía · MichiVet</strong><small>{{ t('online') }}</small></div><b>⋮</b>
+      </div>
+      <div class="demo-chat">
+        <div class="demo-message bot" i18n="@@demoGreeting">{{ t('greeting') }}<br />{{ t('greetingQuestion') }}</div>
+        @if (selectedQuestion(); as selected) {
+        <div class="demo-message user">{{ selected }}</div>
+        @for (question of questions(); track question.label) {
+        @if (question.label === selected) {
+        <div class="demo-message bot">{{ question.answer }}</div>
+        }
+        }
+        }
+      </div>
+      <div class="demo-phone-input" i18n="@@demoInput">{{ t('input') }} <span>➤</span></div>
+    </div>
+    <div class="question-list" aria-label="Preguntas frecuentes" i18n-aria-label="@@demoQuestionsLabel">
+      @for (question of questions(); track question.label) {
+      <button type="button" (click)="answerQuestion(question)">{{ question.label }} <span>→</span></button>
+      }
+    </div>
+    <a class="modal-contact" href="#whatsapp-dialog" (click)="openWhatsAppDialog($event)">{{ t('realProject') }} <span>↗</span></a>
+  </section>
+</div>
+}

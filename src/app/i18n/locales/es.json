@@ -1,0 +1,63 @@
+{
+  "home": "Inicio",
+  "how": "Cómo funciona",
+  "demo": "Demo",
+  "contact": "Contactarme ↗",
+  "eyebrow": "Automatización para negocios que cuidan",
+  "heroTitle": "Tu veterinaria,",
+  "heroAccent": "siempre",
+  "available": "disponible.",
+  "heroText": "Un asistente de WhatsApp que responde preguntas frecuentes, orienta a tus clientes y deja a tu equipo tiempo para lo importante: cuidar mascotas.",
+  "tryDemo": "Probar demo",
+  "learn": "Quiero conocer el proyecto",
+  "proof": "Diseñado para una veterinaria real",
+  "publicDemo": "Demo pública · Integración privada",
+  "fast": "RESPUESTAS RÁPIDAS",
+  "human": "ATENCIÓN HUMANA",
+  "less": "MENOS TAREAS REPETITIVAS",
+  "cared": "CLIENTES ACOMPAÑADOS",
+  "sectionEyebrow": "Una herramienta, tres momentos",
+  "sectionTitle": "La conversación",
+  "sectionAccent": "no se pierde.",
+  "step1": "Pregunta",
+  "step1Text": "El cliente escribe por WhatsApp cuando lo necesita, sin esperar horarios de oficina.",
+  "step2": "Orienta",
+  "step2Text": "El asistente responde lo frecuente con información clara y tono cercano.",
+  "step3": "Conecta",
+  "step3Text": "Cuando hace falta una persona, deriva la conversación al equipo.",
+  "publicEyebrow": "Demo pública",
+  "demoTitle": "Habla con",
+  "demoAccent": "MichiBot.",
+  "demoText": "Prueba algunos escenarios diseñados para mostrar cómo se siente la automatización. La integración real se mantiene privada por protección de datos.",
+  "openDemo": "Abrir demo",
+  "real": "¿Quieres ver la app real? Hablemos ↗",
+  "realProject": "Quiero conocer la aplicación real",
+  "interactive": "DEMO INTERACTIVA",
+  "modalIntro": "Elige una pregunta para simular una conversación con el asistente.",
+  "close": "Cerrar demo",
+  "questionHours": "¿Cuál es el horario?",
+  "answerHours": "Atendemos de lunes a sábado, de 9:00 a. m. a 7:00 p. m. 🐾",
+  "questionServices": "¿Qué servicios ofrecen?",
+  "answerServices": "Consulta general, vacunas, desparasitación y orientación para tu mascota.",
+  "questionLocation": "¿Dónde están ubicados?",
+  "answerLocation": "Estamos en Av. Los Jardines 245. Te esperamos con tu engreído.",
+  "greeting": "Hola, soy Mía, asistente digital de MichiVet. 🐾",
+  "greetingQuestion": "¿En qué puedo ayudarte?",
+  "input": "Escribe un mensaje",
+  "online": "en línea",
+  "today": "HOY",
+  "phoneQuestion": "Quiero saber sus horarios",
+  "phoneAnswer": "Atendemos de lunes a sábado de 9:00 a. m. a 7:00 p. m.",
+  "responses": "respuestas",
+  "responds": "responde en segundos"
+  ,"dialogTitle": "Abrir conversación en WhatsApp"
+  ,"dialogLead": "Serás redirigido a WhatsApp para conversar directamente con Leo."
+  ,"assistantAccordion": "El nombre del asistente cambia"
+  ,"assistantAccordionText": "Puedes elegir el nombre y la personalidad del asistente. En esta demo se llama Mía."
+  ,"businessAccordion": "Se adapta a tu negocio"
+  ,"businessAccordionText": "El asistente puede presentarse como asistente digital de un veterinario independiente, un consultorio o una clínica veterinaria con equipo."
+  ,"privacyAccordion": "Demo pública, integración privada"
+  ,"privacyAccordionText": "La demo muestra el flujo sin exponer conversaciones reales, números ni datos de clientes."
+  ,"cancelWhatsApp": "Cancelar"
+  ,"openWhatsApp": "Abrir WhatsApp ↗"
+}
