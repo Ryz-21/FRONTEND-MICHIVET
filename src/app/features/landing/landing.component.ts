@@ -1,11 +1,38 @@
 ﻿import { Component, computed, signal } from '@angular/core';
 import { COPY, LANGUAGES, type Language, type TranslationKey } from '../../i18n';
+import { NgIcon, provideIcons } from '@ng-icons/core';
+import {
+  lucideArrowRight,
+  lucideArrowUpRight,
+  lucideBatteryFull,
+  lucideEllipsisVertical,
+  lucidePawPrint,
+  lucidePlus,
+  lucideSend,
+  lucideSparkles,
+  lucideWifi,
+  lucideX,
+} from '@ng-icons/lucide';
 
 type CopyKey = TranslationKey;
 type Question = { label: string; answer: string };
 
 @Component({
-  imports: [],
+  imports: [NgIcon],
+  providers: [
+    provideIcons({
+      lucideArrowRight,
+      lucideArrowUpRight,
+      lucideBatteryFull,
+      lucideEllipsisVertical,
+      lucidePawPrint,
+      lucidePlus,
+      lucideSend,
+      lucideSparkles,
+      lucideWifi,
+      lucideX,
+    }),
+  ],
   selector: 'app-landing',
   styleUrl: './landing.component.scss',
   templateUrl: './landing.component.html',

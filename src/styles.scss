@@ -1,3 +1,4 @@
+﻿@import 'primeicons/primeicons.css';
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;900&family=DM+Serif+Display:ital@0;1&display=swap');
 
 :root {
@@ -20,3 +21,4 @@ body { background: var(--paper); margin: 0; }
 button, a { -webkit-tap-highlight-color: transparent; }
 a { text-decoration: none; }
 button:focus-visible, a:focus-visible { outline: 3px solid var(--orange-dark); outline-offset: 4px; }
+
