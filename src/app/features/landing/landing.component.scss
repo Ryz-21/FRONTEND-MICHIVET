@@ -87,8 +87,11 @@
   transform-origin: left;
 }
 .nav-contact {
+  align-items: center;
   border: 1px solid var(--orange);
   color: var(--ink) !important;
+  display: inline-flex;
+  gap: 7px;
   padding: 8px 11px;
 }
 .nav-contact::after {
@@ -286,8 +289,18 @@ h2 em {
   transform: translateY(-3px);
 }
 .button-dark {
+  align-items: center;
   background: var(--ink);
   color: var(--paper);
+}
+.button-dark ng-icon,
+.real-project-link ng-icon {
+  flex: 0 0 auto;
+}
+.real-project-link {
+  align-items: center;
+  display: inline-flex;
+  gap: 7px;
 }
 .button-orange {
   background: var(--orange);

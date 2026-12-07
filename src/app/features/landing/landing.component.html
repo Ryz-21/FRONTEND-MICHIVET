@@ -8,7 +8,8 @@
       <a href="#inicio">{{ t('home') }}</a>
       <a href="#como-funciona">{{ t('how') }}</a>
       <a href="#demo">{{ t('demo') }}</a>
-      <a class="nav-contact" href="#whatsapp-dialog" (click)="openWhatsAppDialog($event)">{{ t('contact') }}</a>
+      <a class="nav-contact" href="#whatsapp-dialog" (click)="openWhatsAppDialog($event)">{{ t('contact') }}
+        <ng-icon name="lucideMessageCircle" size="15" aria-hidden="true"></ng-icon></a>
       <button class="language-switcher" type="button" aria-label="Change language" i18n-aria-label="@@languageSelector"
         [class.switching]="languageChanging()" (click)="cycleLanguage()">
         {{ nextLanguage().toUpperCase() }}
@@ -105,7 +106,8 @@
   <footer class="footer">
     <span>MICHI<span class="brand-mark">VET</span> Â© 2026</span>
     <span>{{ t('footerCredit') }}</span>
-    <a href="#whatsapp-dialog" (click)="openWhatsAppDialog($event)">{{ t('real') }}</a>
+    <a class="real-project-link" href="#whatsapp-dialog" (click)="openWhatsAppDialog($event)">{{ t('real') }}
+      <ng-icon name="lucideArrowUpRight" size="15" aria-hidden="true"></ng-icon></a>
   </footer>
 
   <a class="whatsapp-float" href="#whatsapp-dialog" (click)="openWhatsAppDialog($event)" target="_blank"
@@ -151,7 +153,8 @@
       <div class="dialog-actions">
         <button class="dialog-cancel" type="button" (click)="isWhatsAppDialogOpen = false">{{ t('cancelWhatsApp')
           }}</button>
-        <button class="button button-dark" type="button" (click)="openWhatsApp()">{{ t('openWhatsApp') }}</button>
+        <button class="button button-dark" type="button" (click)="openWhatsApp()">{{ t('openWhatsApp') }}
+          <ng-icon name="lucideMessageCircle" size="16" aria-hidden="true"></ng-icon></button>
       </div>
     </div>
   </section>
