@@ -2,7 +2,7 @@
   "home": "Home",
   "how": "How it works",
   "demo": "Demo",
-  "contact": "Contact me ↗",
+  "contact": "Contact me",
   "eyebrow": "Automation for businesses that care",
   "heroTitle": "Your veterinary clinic,",
   "heroAccent": "always",
@@ -30,7 +30,7 @@
   "demoAccent": "MichiBot.",
   "demoText": "Try scenarios designed to show what the automation feels like. The real integration stays private to protect data.",
   "openDemo": "Open demo",
-  "real": "Want to see the real app? Let’s talk ↗",
+  "real": "Want to see the real app? Let’s talk",
   "realProject": "I want to learn about the real app",
   "interactive": "INTERACTIVE DEMO",
   "modalIntro": "Choose a question to simulate a conversation with the assistant.",
@@ -61,5 +61,5 @@
   ,"privacyAccordion": "Public demo, private integration"
   ,"privacyAccordionText": "The demo shows the flow without exposing real conversations, phone numbers or client data."
   ,"cancelWhatsApp": "Cancel"
-  ,"openWhatsApp": "Open WhatsApp ↗"
+  ,"openWhatsApp": "Open WhatsApp"
 }
