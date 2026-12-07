@@ -62,14 +62,14 @@
           <div class="bubble incoming">{{ t('greeting') }}<br />{{ t('greetingQuestion') }}</div>
           <div class="bubble outgoing">{{ t('phoneQuestion') }}</div>
           <div class="bubble incoming">{{ t('phoneAnswer') }}</div>
-          <div class="bubble incoming tiny">âœ“ âœ“</div>
+          <div class="bubble incoming tiny">✓ ✓</div>
         </div>
         <div class="chat-input">{{ t('input') }} <span><ng-icon name="lucideSend" size="13" aria-hidden="true"></ng-icon></span></div>
       </div>
     </div>
   </section>
 
-  <section class="marquee" aria-label="CaracterÃ­sticas">
+  <section class="marquee" aria-label="Características">
     <span>{{ t('fast') }}</span><ng-icon name="lucideSparkles" size="14" aria-hidden="true"></ng-icon><span>{{ t('human') }}</span><ng-icon name="lucideSparkles" size="14" aria-hidden="true"></ng-icon><span>{{ t('less') }}</span><ng-icon name="lucideSparkles" size="14" aria-hidden="true"></ng-icon><span>{{ t('cared') }}</span>
   </section>
 
@@ -104,7 +104,7 @@
   </section>
 
   <footer class="footer">
-    <span>MICHI<span class="brand-mark">VET</span> Â© 2026</span>
+    <span>MICHI<span class="brand-mark">VET</span> © 2026</span>
     <span>{{ t('footerCredit') }}</span>
     <a class="real-project-link" href="#whatsapp-dialog" (click)="openWhatsAppDialog($event)">{{ t('real') }}
       <ng-icon name="lucideArrowUpRight" size="15" aria-hidden="true"></ng-icon></a>
@@ -167,7 +167,7 @@
     (click)="$event.stopPropagation()">
     <button class="close-button" type="button" [attr.aria-label]="t('close')" (click)="closeDemo()"><ng-icon name="lucideX" size="22" aria-hidden="true"></ng-icon></button>
     <div class="modal-kicker"><span class="online-dot"></span> {{ t('interactive') }}</div>
-    <h2 id="demo-title">MÃ­a <em>{{ t('greetingQuestion') }}</em></h2>
+    <h2 id="demo-title">Mía <em>{{ t('greetingQuestion') }}</em></h2>
     <p class="modal-intro">{{ t('modalIntro') }}</p>
     <div class="demo-phone">
       <div class="demo-phone-notch"></div>
